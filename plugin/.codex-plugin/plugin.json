@@ -1,0 +1,13 @@
+{
+  "name": "data-detective",
+  "version": "0.1.0",
+  "description": "DataDetective local analysis toolkit",
+  "license": "MIT",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "DataDetective",
+    "shortDescription": "Run DataDetective analysis locally",
+    "category": "Developer Tools"
+  }
+}

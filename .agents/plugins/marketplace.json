@@ -1,0 +1,20 @@
+{
+  "name": "data-detective-tools",
+  "interface": {
+    "displayName": "DataDetective"
+  },
+  "plugins": [
+    {
+      "name": "data-detective",
+      "source": {
+        "source": "local",
+        "path": "./plugin"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

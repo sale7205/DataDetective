@@ -1,0 +1,42 @@
+{
+  "rows": 20003,
+  "left": "997.20",
+  "right": "1003.00",
+  "delta": "-5.80",
+  "bridge": {
+    "matched": "0.00",
+    "changed": "-0.80",
+    "right_only": "-2.00",
+    "left_only": "-3.00"
+  },
+  "balanced": true,
+  "exceptions": [
+    {
+      "key": "5",
+      "reason": "changed",
+      "left": "0.30",
+      "right": "1.10",
+      "delta": "-0.80",
+      "left_rows": 2,
+      "right_rows": 1
+    },
+    {
+      "key": "other",
+      "reason": "right_only",
+      "left": "0.00",
+      "right": "2.00",
+      "delta": "-2.00",
+      "left_rows": 0,
+      "right_rows": 1
+    },
+    {
+      "key": "refund",
+      "reason": "left_only",
+      "left": "-3.00",
+      "right": "0.00",
+      "delta": "-3.00",
+      "left_rows": 1,
+      "right_rows": 0
+    }
+  ]
+}
